@@ -84,6 +84,9 @@ foreach($instance in $InstanceName) {
         Write-Error -Message "Failed creating DBA Database" -ErrorAction Stop
     }
 
+    # Intentional: the object-install loops below do not stop on a SQL error.
+    # Invoke-Sqlcmd reports a failed object, and the installer keeps going so the
+    # remaining objects still install. Don't add -AbortOnError or -ErrorAction Stop here.
     #Create tables first
     Write-Verbose "`n        ***Creating/Updating Tables `n"
     $fileList = Get-ChildItem -Path .\tables -Recurse
