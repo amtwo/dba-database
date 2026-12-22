@@ -42,7 +42,7 @@ Wait for the server to report that it is ready, then connect from the host to `l
 
 Passing on SQL Edge does not establish compatibility with SQL Server. Record any untested wrapper, dependency, or engine-specific behavior separately, and repeat relevant runtime checks on a supported SQL Server version before treating them as verified.
 
-Automated coding agents follow this document for code conventions and [AGENTS.md](AGENTS.md) for repository-specific workflow and operational safety. Neither document authorizes deployment or external actions.
+Automated coding agents follow this document for code conventions and [AGENTS.md](AGENTS.md) for repository-specific workflow and operational safety (Claude Code loads AGENTS.md through [CLAUDE.md](CLAUDE.md)). Neither document authorizes deployment or external actions.
 
 ---
 
